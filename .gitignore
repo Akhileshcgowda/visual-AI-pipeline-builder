@@ -1,0 +1,50 @@
+# Dependencies and package managers
+node_modules/
+frontend/node_modules/
+.pnp
+.pnp.js
+
+# Production builds
+build/
+frontend/build/
+dist/
+
+# Python caching & environments
+__pycache__/
+backend/__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+env/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# Sensitive Keys and Credentials
+.env
+.env.*
+*.key
+*.pem
+*.pub
+*credential*
+*secret*
+*config*.json (except actual manifest/settings files)

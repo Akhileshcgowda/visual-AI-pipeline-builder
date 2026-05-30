@@ -1,0 +1,152 @@
+/* BaseNode.css (n8n Redesign) */
+
+.n8n-node {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.05), 0 1px 2px 0 rgba(0, 0, 0, 0.03);
+  width: 180px;
+  height: 52px;
+  display: flex;
+  position: relative;
+  font-family: 'Inter', -apple-system, sans-serif;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.15s ease;
+  box-sizing: border-box;
+  overflow: visible; /* Show sockets and labels outside container */
+}
+
+.n8n-node:hover {
+  border-color: #cbd5e1;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.08), 0 2px 4px -1px rgba(0, 0, 0, 0.04);
+  transform: translateY(-1px);
+}
+
+.n8n-node.node-selected {
+  border-color: #ff6d5a !important; /* n8n primary orange */
+  box-shadow: 0 0 0 2px rgba(255, 109, 90, 0.25), 0 4px 10px rgba(255, 109, 90, 0.15) !important;
+}
+
+/* Left side icon wrapper */
+.n8n-node-icon-wrapper {
+  width: 48px;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  border-top-left-radius: 7px;
+  border-bottom-left-radius: 7px;
+}
+
+.n8n-node-icon {
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+}
+
+/* Right side details wrapper */
+.n8n-node-details {
+  flex: 1;
+  padding: 6px 12px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-width: 0; /* truncate child text correctly */
+  text-align: left;
+}
+
+.n8n-node-title {
+  font-size: 12px;
+  font-weight: 600;
+  color: #1e293b;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.n8n-node-id {
+  font-size: 9px;
+  font-weight: 500;
+  color: #64748b;
+  margin-top: 2px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Socket (Handles) alignment */
+.n8n-socket-wrapper {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  pointer-events: none;
+  z-index: 10;
+}
+
+.left-socket {
+  left: 0;
+}
+
+.right-socket {
+  right: 0;
+}
+
+/* Override React Flow Handle defaults */
+.reactflow__handle {
+  width: 8px !important;
+  height: 8px !important;
+  background: #ffffff !important;
+  border: 2px solid #94a3b8 !important;
+  border-radius: 50% !important;
+  cursor: crosshair;
+  pointer-events: all;
+  transition: transform 0.15s ease, border-color 0.15s ease, background-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.reactflow__handle:hover {
+  transform: scale(1.4);
+  border-color: #ff6d5a !important;
+  background: #ff6d5a !important;
+  box-shadow: 0 0 6px rgba(255, 109, 90, 0.6);
+}
+
+.reactflow__handle-left {
+  left: -4px !important;
+}
+
+.reactflow__handle-right {
+  right: -4px !important;
+}
+
+/* Sockets label formatting */
+.n8n-socket-label {
+  position: absolute;
+  font-size: 9px;
+  font-weight: 600;
+  color: #64748b;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 4px;
+  padding: 1px 4px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.03);
+  white-space: nowrap;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.15s ease, transform 0.15s ease;
+}
+
+.left-label {
+  left: 10px;
+  transform: translateX(-4px);
+}
+
+.right-label {
+  right: 10px;
+  transform: translateX(4px);
+}
+
+/* Show labels on hover */
+.n8n-node:hover .n8n-socket-label {
+  opacity: 1;
+  transform: translateX(0);
+}

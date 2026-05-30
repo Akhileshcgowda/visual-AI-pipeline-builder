@@ -1,0 +1,158 @@
+/* NodeSettingsSidebar.css */
+
+.node-settings-sidebar {
+  width: 320px;
+  height: 100%;
+  background: #ffffff;
+  border-left: 1px solid #e2e8f0;
+  display: flex;
+  flex-direction: column;
+  box-shadow: -4px 0 16px rgba(0, 0, 0, 0.04);
+  font-family: 'Inter', -apple-system, sans-serif;
+  animation: slideIn 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  z-index: 100;
+  box-sizing: border-box;
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+.sidebar-header {
+  padding: 18px 20px;
+  border-bottom: 1px solid #f1f5f9;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.sidebar-title-container {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.sidebar-title-icon {
+  font-size: 16px;
+}
+
+.sidebar-header h3 {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.sidebar-close-btn {
+  background: transparent;
+  border: none;
+  font-size: 14px;
+  color: #94a3b8;
+  cursor: pointer;
+  padding: 4px;
+  border-radius: 4px;
+  transition: all 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sidebar-close-btn:hover {
+  background: #f1f5f9;
+  color: #0f172a;
+}
+
+.sidebar-node-id-badge {
+  font-size: 10px;
+  font-weight: 600;
+  background: #f1f5f9;
+  color: #475569;
+  align-self: flex-start;
+  margin: 8px 20px 0 20px;
+  padding: 2px 8px;
+  border-radius: 4px;
+  letter-spacing: 0.05em;
+  font-family: monospace;
+}
+
+.sidebar-body {
+  flex: 1;
+  overflow-y: auto;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Sidebar Input Groups */
+.sidebar-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.sidebar-group label {
+  font-size: 11px;
+  font-weight: 600;
+  color: #64748b;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.sidebar-input,
+.sidebar-select,
+.sidebar-textarea {
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  color: #0f172a;
+  padding: 8px 12px;
+  font-size: 13px;
+  outline: none;
+  font-family: inherit;
+  transition: all 0.2s;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.sidebar-input:focus,
+.sidebar-select:focus,
+.sidebar-textarea:focus {
+  border-color: #ff6d5a;
+  box-shadow: 0 0 0 2px rgba(255, 109, 90, 0.2);
+}
+
+.sidebar-textarea {
+  resize: vertical;
+  line-height: 1.5;
+}
+
+.sidebar-desc {
+  font-size: 12.5px;
+  line-height: 1.6;
+  color: #475569;
+}
+
+.sidebar-tip {
+  font-size: 11px;
+  color: #64748b;
+  background: #fff8f6;
+  border: 1px solid #ffebe6;
+  border-radius: 6px;
+  padding: 8px 12px;
+  margin: 8px 0 0 0;
+  line-height: 1.4;
+}
+
+.sidebar-tip code {
+  background: #f1f5f9;
+  padding: 1px 4px;
+  border-radius: 3px;
+  font-family: monospace;
+  color: #e11d48;
+}
